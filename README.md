@@ -17,5 +17,5 @@ A construction manager/preconstruction specialist during the day, developing my 
 <p><a href="https://jooj.nikzad.studio"><img src="images/jooj.png" alt="jooj" width="88" align="left"></a><b><a href="https://jooj.nikzad.studio">jooj</a></b><br>Independent Games, Thoughtfully Made</p>
 <br clear="left">
 
-<p><img src="images/ravn.png" alt="Ravn" width="88" align="left"><b>Ravn</b> · Coming soon<br>Your Words, Out Loud</p>
+<p><img src="images/ravn.png" alt="Ravn" width="88" align="left"><b>Ravn</b> · Coming soon<br>Turn Your Writing into Audio</p>
 <br clear="left">
